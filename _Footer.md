@@ -1,1 +1,1 @@
-hi
+navigate the wiki using the sidebar on the right
