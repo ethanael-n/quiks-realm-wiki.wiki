@@ -54,16 +54,16 @@ Depending on the biome, caravans have different loot pools and composition. Cara
 * Evokers may drop more varieties of totem.
 
 ### New Illagers
-
+Sorted roughly by danger level
 * Chillagers: The equivalent of pillagers which spawn in snowy caravans or in snow biome Illager camps. About as harmless.
 * Bashers: Shield-carrying melee Illagers, whose shields can be broken, after which they attack with a stone axe.
 * Provokers: Bow-carrying Illagers that start a fight with a self-buff.
-* Marauders: A cross between the pillager and vindicator; throws hatchets at range and strikes with them at melee range.
 * Archivist: A support Illager which periodically performs an area-of-effect knockback attack.
-* Sorcerer: A magical Illager which often teleports to disorient attackers and keep its distance, and summons purple non-spreading flames.
 * Alchemist: Like a witch, but uses lingering potions in direct combat, and attacks with a bow.
-* Necromancer: A dangerous Illager that summons undead daylight-resistant mobs to fight for it, and can attack with a skull projectile.
 * Firecaller: Exclusive to rare structures and never appear as a part of raids or caravans. Fights using ordinary spreading fire, that's why.
+* Sorcerer: A magical Illager which often teleports to disorient attackers and keep its distance, and summons purple non-spreading flames.
+* Marauders: A cross between the pillager and vindicator; throws hatchets at range and strikes with them at melee range.
+* Necromancer: A dangerous Illager that summons undead daylight-resistant mobs to fight for it, and can attack with a skull projectile.
 * Inquisitor: A dangerous Illager with a sword and shield, with health and damage to butt heads with Iron Golems. When the shield is broken, nearby defenders gain Weakness.
 * Invoker and Frostologer: Boss Illagers exclusive to structures.
 
