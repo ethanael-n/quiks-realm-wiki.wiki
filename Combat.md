@@ -14,7 +14,7 @@ Along with vanilla Husks (Drowned have been banned for the foreseeable future fo
 
 ### Skeletons
 
-Along with vanilla Bogged, Stray, Parched, and Wither, Skeletons come in 5 new variants:
+Along with vanilla Bogged, Stray, Parched, and Wither, Skeletons come in new variants:
 * The Verdant, which spawns in jungles in place of normal skeletons. The Verdant shoots poison arrows.
 * The Murk, which spawns in oceans as a supplement to Drowned. The Murk can be sheared for corals.
 * The Multishot, which spawn infrequently in any biome. The Multishot skeleton fires 3 arrows in a shotgun pattern.
