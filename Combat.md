@@ -41,6 +41,25 @@ There are a few entirely new mobs with new mechanics, found deep in the caves:
 
 ## Illagers
 
-Along with the typical set of Illagers, there are many new ones and new mechanics:
+Along with the typical set of Illagers, there are many new ones and new mechanics.
+
+### Caravans
+
+Along with the typical patrols, which remain unchanged, you might now rarely encounter an Illager caravan. Pillagers often carry tiered crossbows.
+Depending on the biome, caravans have different loot pools and composition. Caravan members can range from a couple weak illagers to a precession of dangerous specialists, but dangerous caravans are rarer and have more loot to give.
+
+### New Illagers
+
+* Chillagers: The equivalent of pillagers which spawn in snowy caravans or in snow biome Illager camps. About as harmless.
+* Bashers: Shield-carrying melee Illagers, whose shields can be broken, after which they attack with a stone axe.
+* Provokers: Bow-carrying Illagers that start a fight with a self-buff.
+* Marauders: A cross between the pillager and vindicator; throws hatchets at range and strikes with them at melee range.
+* Archivist: A support Illager which periodically performs an area-of-effect knockback attack.
+* Sorcerer: A magical Illager which often teleports to disorient attackers and keep its distance, and summons purple non-spreading flames.
+* Alchemist: Like a witch, but uses lingering potions in direct combat, and attacks with a bow.
+* Necromancer: A dangerous Illager that summons undead daylight-resistant mobs to fight for it, and can attack with a skull projectile.
+* Firecaller: Exclusive to rare structures and never appear as a part of raids or caravans. Fights using ordinary spreading fire, that's why.
+* Inquisitor: A dangerous Illager with a sword and shield, with health and damage to butt heads with Iron Golems. When the shield is broken, nearby defenders gain Weakness.
+* Invoker and Frostologer: Boss Illagers exclusive to structures.
 
 Mobs that spawn with gear may also spawn with modded gear or themed sets.
