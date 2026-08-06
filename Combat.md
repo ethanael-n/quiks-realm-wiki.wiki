@@ -2,7 +2,7 @@
 
 The Realm introduces several changes to overworld combat; more mobs, more weapons.
 
-# Mob Buffs
+# Mob Buffs and Variants
 
 Existing Vanilla mobs get markedly harder, dealing 1.5x more damage, and have several variants:
 
@@ -37,6 +37,7 @@ There are a few entirely new mobs with new mechanics, found deep in the caves:
 * The Cave Centipede, a huge multi-segmented hostile creature that can climb to reach the player.
 * The Murmur, which can additionally spawn at any y-level in cherry forest biomes, which extends its neck to attack from long range.
 * The Rocky Roller, which spawns in dripstone caves and attacks by rolling.
+* The Skelewag, which spawn where Drowned and Murk spawn and are hostile fish.
 
 
 
