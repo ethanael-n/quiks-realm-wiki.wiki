@@ -1,6 +1,6 @@
 # Intro
 
-The Realm introduces several changes to combat; more mobs, more weapons.
+The Realm introduces several changes to overworld combat; more mobs, more weapons.
 
 # Mob Buffs
 
@@ -25,5 +25,19 @@ Along with vanilla Bogged, Stray, Parched, and Wither, Skeletons come in 5 new v
 Creepers come in 2 new rare variants:
 * The Burrowing Creeper, which digs under the floor to get behind the player to explode.
 * The Lightning Creeper, which summons lightning when it explodes.
+
+### Spiders
+
+Along with the Cave Spider, Spiders come in a new regional variant:
+* The Scorched, which spawns in the Inferno, or the deepest layer of caves pockmarked by magma and lava pools.
+
+### New Mobs
+
+There are a few entirely new mobs with new mechanics, found deep in the caves:
+* The Cave Centipede, a huge multi-segmented hostile creature that can climb to reach the player.
+* The Murmur, which can additionally spawn at any y-level in cherry forest biomes, which extends its neck to attack from long range.
+* The Rocky Roller, which spawns in dripstone caves and attacks by rolling.
+
+
 
 Mobs that spawn with gear may also spawn with modded gear or themed sets.
