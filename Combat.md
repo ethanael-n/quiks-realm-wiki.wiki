@@ -4,6 +4,7 @@ The Realm introduces several changes to overworld combat; more mobs, more weapon
 
 # Mob Buffs and Variants
 
+Mobs that spawn with gear may rarely spawn with modded gear or themed sets.
 Existing Vanilla mobs get markedly harder, dealing 1.5x more damage, and have several variants:
 
 ## Zombies
@@ -66,5 +67,3 @@ Sorted roughly by danger level
 * Necromancer: A dangerous Illager that summons undead daylight-resistant mobs to fight for it, and can attack with a skull projectile.
 * Inquisitor: A dangerous Illager with a sword and shield, with health and damage to butt heads with Iron Golems. When the shield is broken, nearby defenders gain Weakness.
 * Invoker and Frostologer: Boss Illagers exclusive to structures.
-
-Mobs that spawn with gear may also spawn with modded gear or themed sets.
