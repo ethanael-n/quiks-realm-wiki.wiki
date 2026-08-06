@@ -45,8 +45,13 @@ Along with the typical set of Illagers, there are many new ones and new mechanic
 
 ### Caravans
 
-Along with the typical patrols, which remain unchanged, you might now rarely encounter an Illager caravan. Pillagers often carry tiered crossbows.
+Along with the typical patrols, which remain unchanged, you might now rarely encounter an Illager caravan.
 Depending on the biome, caravans have different loot pools and composition. Caravan members can range from a couple weak illagers to a precession of dangerous specialists, but dangerous caravans are rarer and have more loot to give.
+
+### Illager Changes
+* Pillagers now often spawn with tiered and enchanted crossbows.
+* Illusioners now appear as part of raids and caravans.
+* Evokers may drop more varieties of totem.
 
 ### New Illagers
 
