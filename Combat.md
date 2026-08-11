@@ -34,9 +34,9 @@ Along with the Cave Spider, Spiders come in a new regional variant:
 
 ## New Mobs
 
-There are a few entirely new mobs with new mechanics, found deep in the caves:
-* The Cave Centipede, a huge multi-segmented hostile creature that can climb to reach the player.
-* The Murmur, which can additionally spawn at any y-level in cherry forest biomes, which extends its neck to attack from long range.
+There are several entirely new mobs with new mechanics, here are just a few:
+* The Cave Centipede, a huge multi-segmented hostile creature which spawns deep in caves. that can climb to reach the player.
+* The Murmur, which normally spawn deep in caves but can spawn at any y-level in cherry forest biomes, which extends its neck to attack from long range.
 * The Rocky Roller, which spawns in dripstone caves and attacks by rolling.
 * The Skelewag, which spawn where Drowned and Murk spawn and are hostile fish.
 
