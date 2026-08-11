@@ -11,7 +11,7 @@ Existing Vanilla mobs get markedly harder, with higher chances of spawning with 
 
 Along with vanilla Husks (Drowned have been banned for the foreseeable future for performance reasons), Zombies come in 2 new variants:
 * The Gelid, which spawns in cold biomes in place of normal Zombies. The Gelid throws a snowball on detection, and inflicts Freezing with attacks.
-* The Thicket / Toxic, which spawn in jungles in place of normal zombies / as a rare spawn respectively. They inflict poison with attacks.
+* The Thicket / Plague, which spawn in jungles in place of normal zombies / as a rare spawn respectively. They inflict poison with attacks.
 
 ## Skeletons
 
