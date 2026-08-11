@@ -5,7 +5,7 @@ The Realm introduces several changes to overworld combat; more mobs, more weapon
 # Mob Buffs and Variants
 
 Mobs that spawn with gear may rarely spawn with modded gear or themed sets.
-Existing Vanilla mobs get markedly harder, dealing 1.5x more damage, and have several variants:
+Existing Vanilla mobs get markedly harder, with higher chances of spawning with gear, and have several variants:
 
 ## Zombies
 
