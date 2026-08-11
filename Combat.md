@@ -42,7 +42,7 @@ There are a few entirely new mobs with new mechanics, found deep in the caves:
 
 ## Illagers
 
-Along with the typical set of Illagers, there are many new ones and new mechanics.
+Along with the typical set of Illagers, there are many new ones and new mechanics. Outside of raids and caravans, most Illagers can be found in certain structures like camps, outposts, and mansions.
 
 ### Caravans
 
