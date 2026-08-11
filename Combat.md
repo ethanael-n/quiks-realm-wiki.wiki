@@ -58,10 +58,11 @@ Depending on the biome, caravans have different loot pools and composition. Cara
 
 ### New Illagers
 Sorted roughly by danger level
-* Chillagers: The equivalent of pillagers which spawn in snowy caravans or in snow biome Illager camps. They shoot glacial arrows, which can rapidly cause freezing.
+
 * Bashers: Shield-carrying melee Illagers, whose shields can be broken, after which they attack with a stone axe.
 * Provokers: Bow-carrying Illagers that start a fight with a self-buff.
 * Archivist: A support Illager which periodically performs an area-of-effect knockback attack.
+* Chillager: The equivalent of pillagers which spawn in snowy caravans or in snow biome Illager camps. They shoot glacial arrows, which can rapidly cause freezing.
 * Alchemist: Like a witch, but uses lingering potions in direct combat, and attacks with a bow.
 * Firecaller: Exclusive to rare structures and never appear as a part of raids or caravans. Fights using ordinary spreading fire, that's why.
 * Deceiver: An illusioner-like Illager that creates mirages and goes invisible.
