@@ -46,11 +46,13 @@ Along with the typical set of Illagers, there are many new ones and new mechanic
 
 ### Caravans
 
-Along with the typical patrols, which remain unchanged, you might now rarely encounter an Illager caravan.
-Depending on the biome, caravans have different loot pools and composition. Caravan members can range from a couple weak illagers to a precession of dangerous specialists, but dangerous caravans are rarer and have more loot to give.
+You might now rarely encounter an Illager caravan.
 
-### Illager Changes
-* Pillagers now often spawn with tiered and enchanted crossbows.
+Depending on the biome, caravans have different loot pools and composition. Caravan members can range from a couple weak illagers to a precession of dangerous specialists, but dangerous caravans are rarer and have more loot to give. Themed sets determine the pack animal loot and member composition; fight filibusters in the desert, smugglers in the swamps, and poachers in the jungle.
+
+### Vanilla Changes
+* Pillagers might spawn with different crossbow tiers, and their base crossbow is often trimmed.
+* Vindicators might spawn with different kinds of axes, and their base axe is often trimmed.
 * Illusioners now appear as part of raids and caravans.
 * Evokers may drop more varieties of totem.
 
@@ -62,6 +64,7 @@ Sorted roughly by danger level
 * Archivist: A support Illager which periodically performs an area-of-effect knockback attack.
 * Alchemist: Like a witch, but uses lingering potions in direct combat, and attacks with a bow.
 * Firecaller: Exclusive to rare structures and never appear as a part of raids or caravans. Fights using ordinary spreading fire, that's why.
+* Deceiver: An illusioner-like Illager that creates mirages and goes invisible.
 * Sorcerer: A magical Illager which often teleports to disorient attackers and keep its distance, and summons purple non-spreading flames.
 * Marauders: A cross between the pillager and vindicator; throws hatchets at range and strikes with them at melee range.
 * Necromancer: A dangerous Illager that summons undead daylight-resistant mobs to fight for it, and can attack with a skull projectile.
